@@ -10,7 +10,7 @@ license = { text = "MIT" }
 authors = [{ name = "Guillaume de Boyer-Montegut" }]
 requires-python = ">=3.10"
 dependencies = [
-    "pyhorn>=0.1.0",
+    "pyhorn @ git+https://github.com/minipons/pyhorn.git@main",
     "fastapi>=0.100.0",
     "uvicorn[standard]>=0.22.0",
 ]
